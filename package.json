@@ -1,0 +1,7 @@
+{
+  "name": "pruebas-gamma",
+  "version": "1.0.0",
+  "description": "Pruebas técnicas",
+  "main": "index.js",
+  "type": "commonjs"
+}
